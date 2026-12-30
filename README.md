@@ -1,11 +1,5 @@
 # Discount Legitimacy Classifier — Explainable AI for E-Commerce Pricing
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-1.0.0-009688.svg)](https://fastapi.tiangolo.com)
-[![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B.svg)](https://streamlit.io)
-[![Tests Passing](https://img.shields.io/badge/pytest-12%20passed-brightgreen.svg)](https://docs.pytest.org)
-[![F1-Score](https://img.shields.io/badge/F1--Score-96.4%25-success.svg)](./Methodology.md)
-
 An end-to-end, unsupervised machine learning and Explainable AI (XAI) system that detects **manufactured e-commerce discounts** (prices inflated prior to a sale) and translates technical anomaly scores into plain-English consumer reasons.
 
 ---
